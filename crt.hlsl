@@ -23,19 +23,19 @@ cbuffer PixelShaderSettings : register(b0) {
 };
 
 // Shader Options
-#define ENABLE_CURVE            1
+#define ENABLE_CURVE            0
 #define ENABLE_OVERSCAN         1
 #define ENABLE_BLOOM            1
 #define ENABLE_BLUR             1
-#define ENABLE_GRAYSCALE        1
+#define ENABLE_GRAYSCALE        0
 #define ENABLE_BLACKLEVEL       1
 #define ENABLE_REFRESHLINE      1
 #define ENABLE_SCANLINES        1
-#define ENABLE_TINT             1
+#define ENABLE_TINT             0
 #define ENABLE_GRAIN            1
 
 // Settings - Curve
-#define CURVE_INTENSITY         1
+#define CURVE_INTENSITY         0.3
 
 // Settings - Overscan
 #define OVERSCAN_PERCENTAGE     0.02
@@ -60,7 +60,7 @@ cbuffer PixelShaderSettings : register(b0) {
 
 // Settings - Tint
 // Colors variations from https://superuser.com/a/1206781
-#define TINT_COLOR              TINT_AMBER
+#define TINT_COLOR              TINT_APPLE_IIc
 
 #define TINT_AMBER              float3(1.0, 0.7, 0.0) // P3 phosphor
 #define TINT_LIGHT_AMBER        float3(1.0, 0.8, 0.0)
